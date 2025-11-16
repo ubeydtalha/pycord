@@ -31,7 +31,7 @@ Pycord is a modern, easy to use, feature-rich, and async ready API wrapper for D
 Fork Features
 ------------
 - Tag objects added
-- Createing thread from forum channel return Tuple[Thread,Message]
+- Creating thread from forum channel return Tuple[Thread,Message]
 - Create , delete , get tags
 - Add multiple users to thread 
 
